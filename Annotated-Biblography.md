@@ -86,10 +86,34 @@ Special-education students are picked up and dropped off directly at their homes
 Each student should be served differently depending on the severity of his/her particular disability. Since some students need special equipment and help, they should be assigned to a special bus that can serve them ( student-bus eligibility)  
 
 
-#### 
+#### Ripplinger, D. (2005). Rural School Vehicle Routing Problem. Transportation Research Record, 1922(1), 105–110. https://doi.org/10.1177/0361198105192200114
 
-####
+School bus routing problem traditionally been defined in an urban context → rural areas have unique attributes of the problem (longer ride time and larger attendance areas)
+In such cases, investigate what size and mix of vehicles are most efficient, factoring in the need to transport students with special needs
+→ Ripplinger (2005) develops a new mathematical model and new heuristic
+The new heuristic has 2 parts:
+construct the initial route
+improve it using a fixed tenure tabu search algorithm
+→ Compared to other existing bus routing heuristic, this one provides a set of routes that is: lower ride times, decreased likelihood of injury + cost
 
-####
+#### Russell, R. A., & Morrel, R. B. (1986). Routing Special-Education School Buses. Interfaces, 16(5), 56–64. https://doi.org/10.1287/inte.16.5.56
+
+[Russell and Morrel (1986)](https://www.sciencedirect.com/science/article/pii/S037722170900349X#bib63) constructed an initial solution by employing a modified savings algorithm ([Clarke and Wright, 1964](https://www.sciencedirect.com/science/article/pii/S037722170900349X#bib20)) and improved the solution by the 3-opt algorithm and M-TOUR improvement algorithm ([Russell, 1977](https://www.sciencedirect.com/science/article/pii/S037722170900349X#bib61)). 
+However, since special-education routes often have several destination schools due to the diversity of students, the number of schools to be visited by a bus tends to be excessive
+→ Thus, to reduce the number of school visits for a bus and student riding time, they developed a shuttle system:
+the buses pick up the students and then travel to one of the two shuttle locations where the two schools with the most students are heading to. After which, the students belonging to the shuttle schools are unloaded, and the remaining students are reassigned to the buses. In their shuttle system, the number of school visits is limited to two schools. 
+→ The shuttle system is effective in generating compact routes and reducing the number of schools visits for some of the routes.
+In some real world problems, special-education students and general students could ride the same bus at the same time. However, to the best of our knowledge, no studies have considered this problem.
+
+#### Schittekat, P., Kinable, J., Sorensen, K., Sevaux, M., Spieksma, F., and Johan Springael (2013) A Metaheuristic for the School Bus Routing Problem With Bus Stop Selection. European Journal of Operational Research 229(2): 518-528
+
+*** Effective in urban setting, but not rural → not applicable to Franklin County 
+This paper focuses on the joint problem of bus route generation and bus stop selection - 2 important SBRP sub-problem. They propose 3 simultaneous decisions to be made:
+Determine the set of stops to visit
+Determine for each student which stop they should walk to
+Determine routes that lie along the chosen stops, so that the total traveled distance is minimized
+→ A MIP model
+
+In this figure, dots represent students, small squares represent potential stops and a big square is a destination
 
 
