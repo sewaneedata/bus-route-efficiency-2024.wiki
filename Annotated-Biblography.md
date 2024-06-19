@@ -38,6 +38,10 @@ The source also explores graph algorithms, specifically Dijkstra’s algorithm, 
 
 The paper addresses the challenge of efficiently routing and scheduling school buses for a rural school system. It focuses on two main components: routing (determining the stop-to-stop route for each bus) and scheduling (determining times at all bus stops). The authors use an expert system programmed in TURBO PROLG, specifically designed for IBM/XT computers. This system aims to optimize bus routes and schedules for rural county school systems in Alabama. The bus routes are designed to satisfy various constraints, including bus capacity, student riding time, school time windows, and road conditions. The goal is to minimize the number of buses required, reduce fleet travel time, and balance bus loads. In summary, the paper proposes an intelligent approach to address the complexities of school bus routing and scheduling, considering both efficiency and practical constraints.
 
+#### Ellegood, W. A., Solomon, S., North, J., & Campbell, J. F. (2020). School bus routing problem: Contemporary trends and research directions. *Omega, 95*, 102056. 
+
+This source concentrates on the school bus routing problem (SBRP), which solutions are critical to the function of a safe and dependable school bus system to transport students. The ability to generate a  highly functional SBS (school bus system) is dependent on adopting new research that examines real world problems faced by school bus systems. This problem setting includes issues like mixed loading or students across all grades riding a single bus, and serving multiple schools across a city or county. This source presents an upgraded assessment of literature that  approaches the notion of shifting to metaheuristic solutions to optimize the new real world approach to the intricate problem settings of the SBS. By reviewing publications chosen by potential to present methods that examine an aspect of the SBRP it allows for the contemplation of the problems characteristics and the methods of solution. A classification strategy is implemented to organize each category of  the literature in terms of problem characteristics and the more specific criteria that encompass school bus routes. A major portion of recent publications on the  bus route generation sub-problem, whose main characteristics are: Bus stop selection (BSS), Bus route generation (BRG), Bus route scheduling (BRS) have focused on reducing a single part of the cost; either the number of buses or the distance traveled. Publications on the bus stop selection sub-problem seek to minimize one of three objectives, total student walking distance (SWD), number of bus stops (NS), or shared bus stops (SBS). A number of SBRP publications  present models seeking to improve the equity between trips by minimizing the maximum ride length (MRL) [1,14,75,88]. The ride length of a trip is measured as the time or distance from the first bus stop to the destination school. Therefore, minimizing the MRL seeks to improve the fairness of ride length between trips. Within this bus route literature there are several constraints and within new SBR literature 5 additional constraints have been proposed to adapt to realistic issues with bus routes. Recent research considers the modern complexities of the SBS. A key  trend in solution approaches has been the application of a variety of metaheuristic algorithms, which are a natural fit for the greater model complexity. Among several decades of research there are key components that prove to be vital grounds for future research. 1) solution approaches, 2) analysis of mixed loading, 3) incorporating ridership uncertainty, 4) broader models to incorporate social and cultural factors, and 5) implementation of SBRP solution approaches.
+In summary, newly proposed ideas seem to perpetuate the efficient development of modern SBS.
 
 #### *Gleason, J., Belcher, J., Savich, P., & Britt, D. (2008). Incorporating a Critical Pedagogy of Place in the Mathematics Classroom: Rural School Bussing. Journal of Teaching and Learning, 5, 23–37.* https://doi.org/10.22329/jtl.v5i2.252
 
@@ -45,12 +49,9 @@ There are unique attributes of rural areas that are different from the urban
 lower population density, greater travel distance per route, fewer riders per bus stop, more stops per route, fewer or virtually no one-way streets, more buses staying overnight at drivers’ homes, and fewer alternative roads available for the bus stops remote from the school.
 Routes are generated to reduce the number of buses required and the fleet traveling distance.
 
-
-
 #### Mandujano, P., Giesen, R., & Ferrer, J.-C. (2012). Model for Optimization of Locations of Schools and Student Transportation in Rural Areas. *Transportation Research Record, 2283*(1), 74–80. https://doi.org/10.3141/2283-08
 
 The methodology used in this study for optimizing rural school locations and student transportation involves defining constraints for school types and classroom allocations, balancing operational needs with student distribution, and considering user and decision-maker preferences. It employs a heuristic model for routing and shift programming, improving transportation efficiency by scheduling routes and integrating pickup and delivery. Applied in Barão de Grajaú, Brazil, the model reduced the number of schools and costs. Future research could refine transportation proxies, analyze demographic changes, and integrate public transportation, enhancing the model’s adaptability and comprehensiveness. This journal helps by giving us a potential optimization algorithm for a place that has a similar problem. A problem with this is the math is rather complicated making it difficult to do ourselves. 
-
 
 #### Moura Miranda, D., Camargo, R., Vieira Conceicao, S., Porto, M., & Nunes, N. (2021). A metaheuristic for the rural school bus routing problem with bell adjustment. *Expert Systems with Applications, 180*, 115086. https://doi.org/10.1016/j.eswa.2021.115086
 
@@ -60,9 +61,7 @@ Deal with more complex solution design and greater computational complexity, und
 Results of statistical analysis show significant cost savings with or without multi-loading
 Instances with a lower number of vehicles and a higher number of schools = higher savings 
 
-
 ####  ​​Park, J., & Kim, B.-I. (2010). The school bus routing problem: A review. *European Journal of Operational Research, 202*(2), 311–319. https://doi.org/10.1016/j.ejor.2009.05.017
-
 
 This paper comprehensively reviews the school bus routing problem (SBRP). SBRP seeks to plan an efficient schedule for school buses where each bus picks up students from various stops (bus stops, in the paper) and delivers them to their designated schools. SBRP contains a class of problems (maximum capacity of a bus, maximum riding time of a student, the time window of a school) and smaller sub-problems.
 There are 5 ways to solve a SBRP issue:
@@ -84,7 +83,6 @@ route scheduling: specifies the exact starting and ending time of each route and
 Special-education students are picked up and dropped off directly at their homes and not at their bus stops
  More rigid restrictions on the maximum riding time for a special-education student in a bus than for a general student
 Each student should be served differently depending on the severity of his/her particular disability. Since some students need special equipment and help, they should be assigned to a special bus that can serve them ( student-bus eligibility)  
-
 
 #### Ripplinger, D. (2005). Rural School Vehicle Routing Problem. *Transportation Research Record, 1922*(1), 105–110. https://doi.org/10.1177/0361198105192200114
 
