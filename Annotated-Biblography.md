@@ -103,7 +103,7 @@ the buses pick up the students and then travel to one of the two shuttle locatio
 → The shuttle system is effective in generating compact routes and reducing the number of schools visits for some of the routes.
 In some real world problems, special-education students and general students could ride the same bus at the same time. However, to the best of our knowledge, no studies have considered this problem.
 
-#### Schittekat, P., Kinable, J., Sorensen, K., Sevaux, M., Spieksma, F., and Johan Springael (2013) A Metaheuristic for the School Bus Routing Problem With Bus Stop Selection. *European Journal of Operational Research 229*(2): 518-528
+#### Schittekat, P., Kinable, J., Sorensen, K., Sevaux, M., Spieksma, F., and Johan Springael (2013) A Metaheuristic for the School Bus Routing Problem With Bus Stop Selection. *European Journal of Operational Research 229*(2): 518-528 https://www.sciencedirect.com/science/article/pii/S0377221713001586
 
 *** Effective in urban setting, but not rural → not applicable to Franklin County 
 This paper focuses on the joint problem of bus route generation and bus stop selection - 2 important SBRP sub-problem. They propose 3 simultaneous decisions to be made:
